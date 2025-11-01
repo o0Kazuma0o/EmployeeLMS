@@ -1,0 +1,18 @@
+.\env\Scripts\activate 
+
+python manage.py runserver
+
+python manage.py migrate 
+
+python manage.py makemigrations
+
+token
+a74fe6918381ee4aa761f4484615d6ad7eeb4c67
+
+
+TO DO:
+when employee took the quiz with the passing score, the progress bar will increase
+view the results of quiz on instructor side and can give another chance to employee to try again the quiz
+creating, modifying, deleting needs permission from admin
+notifications to instructors when the acion above is approve
+add otp on login and registering via gmail
